@@ -70,7 +70,7 @@ Network monitoring is a multifaceted practice that involves the comprehensive ob
 ** **
 **Performance Monitoring:** Performance monitoring is the cornerstone of network surveillance. Monitoring bandwidth use, latency, and packet loss in real time is a part of this. This section guarantees the network's smooth operation and regular adherence to performance standards.
 
-******Security Monitoring:** The importance of security monitoring cannot be overstated in the modern digital era. Protecting a network against intruders, viruses, and other dangers is the primary goal of security monitoring. 
+**Security Monitoring:** The importance of security monitoring cannot be overstated in the modern digital era. Protecting a network against intruders, viruses, and other dangers is the primary goal of security monitoring. 
 
 Keeping an eye out for suspicious activity, spotting threats, and warning of potential breaches in security are all part of the job.
 
