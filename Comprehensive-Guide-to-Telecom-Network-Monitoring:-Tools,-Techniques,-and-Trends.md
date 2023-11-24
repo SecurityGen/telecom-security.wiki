@@ -32,9 +32,9 @@ Table of Contents:
    - Wireshark: Deep-dive Traffic Analysis
    - Zabbix: Scalability and Versatility
 
-6. SecGen: Revolutionising Telecom Network Monitoring for a Connected Future
-   - Introduction to SecGen
-   - The Future with SecGen Solutions
+6. SecurityGen: Revolutionising Telecom Network Monitoring for a Connected Future
+   - Introduction to SecurityGen
+   - The Future with SecurityGen Solutions
 
 Exploring the Potential of Telecom Network Monitoring
 
@@ -116,10 +116,10 @@ Wireshark: Wireshark is a powerful packet analyzer that can reveal hidden patter
 
 Zabbix: Zabbix is a free and open-source monitoring tool for computers, servers, and virtual machines. Its ability to both collect metrics and display them visually is particularly impressive. Because of its scalability, Zabbix may be used effectively by organisations of any size.
 
-**SecGen: Revolutionising Telecom Network Monitoring for a Connected Future**
+**SecurityGen: Revolutionising Telecom Network Monitoring for a Connected Future**
 
-When considering the several options for telecom network monitoring, [SecGen](https://secgen.com/) stands out as the clear winner. 
+When considering the several options for telecom network monitoring, [SecurityGen](https://secgen.com/) stands out as the clear winner. 
 
-SecGen facilitates the smooth functioning of telecom networks and prepares the path for a more connected, efficient, and secure digital future with their innovative technologies and unmatched experience. 
+SecurityGen facilitates the smooth functioning of telecom networks and prepares the path for a more connected, efficient, and secure digital future with their innovative technologies and unmatched experience. 
 
-In order to achieve operational excellence and drive innovation in the telecom sector, entrusting SecGen with your network monitoring needs is a crucial step.
+In order to achieve operational excellence and drive innovation in the telecom sector, entrusting SecurityGen with your network monitoring needs is a crucial step.
