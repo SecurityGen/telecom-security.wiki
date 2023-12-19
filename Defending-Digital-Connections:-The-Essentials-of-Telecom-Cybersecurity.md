@@ -123,4 +123,4 @@ As we navigate the digital landscape where connectivity is king, the guards of o
 
 These cyber sentinels protect the global network against the ever-increasing number of cyberattacks that are being launched every day.
 
-To keep up with the continually evolving telecom cybersecurity landscape, consider working with the pros at [SecurituGen](https://secgen.com/cyber-security-solutions). With SecurityGen's help, your telecom network will be secure, your connections will be safe, and your company will be prepared for a prosperous digital future.
+To keep up with the continually evolving telecom cybersecurity landscape, consider working with the pros at [SecurityGen](https://secgen.com/cyber-security-solutions). With SecurityGen's help, your telecom network will be secure, your connections will be safe, and your company will be prepared for a prosperous digital future.
