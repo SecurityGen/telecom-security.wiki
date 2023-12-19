@@ -31,7 +31,7 @@
 
 Telecom cybersecurity is at the forefront of this mission, protecting the lifeblood of communication networks. 
 
-This article provides a particular setting for the importance of telecom cybersecurity in the industry, showing that this is more than simply a passing fad. 
+This article provides a particular setting for the importance of [telecom cybersecurity](https://secgen.com/cyber-security-solutions) in the industry, showing that this is more than simply a passing fad. 
 
 In this article, we will discuss the importance of understanding the cyber threats that exist today, as well as the 5 cybersecurity strategies that are used to protect these networks. 
 
