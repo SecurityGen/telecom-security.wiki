@@ -24,8 +24,8 @@
    - Emphasis on the importance of cybersecurity in the telecom industry.
    - Reasons include protecting sensitive data, maintaining network availability, preserving trust and reputation, compliance with regulations, and mitigating economic consequences.
 
-6. Empower Your Network's Future with SecGen: Your Telecom Cybersecurity Partner
-   - Encouragement to consider consulting with SecGen, a trusted partner in telecom cybersecurity solutions.
+6. Empower Your Network's Future with SecurityGen: Your Telecom Cybersecurity Partner
+   - Encouragement to consider consulting with SecurityGen, a trusted partner in telecom cybersecurity solutions.
 
 **Discovering the Vital World of Telecom Cybersecurity**
 
@@ -117,10 +117,10 @@ This information is susceptible to theft and exploitation in the absence of adeq
 
 **Economic Consequences:**  Cyberattacks may result in significant economic ramifications, encompassing expenses related to countermeasures, prospective litigation, and revenue loss. By investing in cybersecurity, these financial burdens can be substantially mitigated.
 
-**Empower Your Network's Future with SecGen: Your Telecom Cybersecurity Partner**
+**Empower Your Network's Future with SecurityGen: Your Telecom Cybersecurity Partner**
 
 As we navigate the digital landscape where connectivity is king, the guards of our communication networks are none other than the stalwart defenders of telecom cybersecurity. 
 
 These cyber sentinels protect the global network against the ever-increasing number of cyberattacks that are being launched every day.
 
-To keep up with the continually evolving telecom cybersecurity landscape, consider working with the pros at [SecGen](https://secgen.com/cyber-security-solutions). With SecGen's help, your telecom network will be secure, your connections will be safe, and your company will be prepared for a prosperous digital future.
+To keep up with the continually evolving telecom cybersecurity landscape, consider working with the pros at [SecurituGen](https://secgen.com/cyber-security-solutions). With SecurityGen's help, your telecom network will be secure, your connections will be safe, and your company will be prepared for a prosperous digital future.
